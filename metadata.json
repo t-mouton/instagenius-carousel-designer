@@ -1,0 +1,5 @@
+{
+  "name": "InstaGenius Carousel Designer",
+  "description": "A Canva-like design tool powered by Gemini. Generate complete Instagram carousel bundles (content + design) from a single topic. Edit, style, and preview your slides instantly.",
+  "requestFramePermissions": []
+}
